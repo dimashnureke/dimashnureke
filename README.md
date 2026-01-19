@@ -1,16 +1,17 @@
-## Hi there 👋
+ Full Stack Developer with a strong focus on **React, TypeScript, and Node.js**  
+ Master's student in **Information Security**  
+ Interested in secure web applications, APIs, and system design 
 
-<!--
-**dimashnureke/dimashnureke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Tech Stack
+**Frontend:**  
+- React, TypeScript, JavaScript  
+- HTML, CSS  
 
-Here are some ideas to get you started:
+**Backend:**  
+- Node.js  
+- REST APIs  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Other:**  
+- Git / GitHub / GitLab  
+- Basic DevOps & Linux  
+- Web & application security fundamentals 
