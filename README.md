@@ -5,7 +5,7 @@
  Tech Stack  
 - React, TypeScript, JavaScript, MUI, HTML, CSS, Node.js, REST APIs  
 
- Other:  
+ Other  
 - Git / GitHub / GitLab  
 - Basic DevOps & Linux  
 - Web & application security fundamentals 
