@@ -1,11 +1,26 @@
- Full Stack Developer with a strong focus on React, TypeScript, and Node.js  
- Master's student in information security  
- Interested in secure web applications, apis, and system design 
+## About Me
 
- Tech Stack  
-- React, TypeScript, JavaScript, MUI, HTML, CSS, Node.js, REST apis  
+Full Stack Developer with a strong focus on React, TypeScript, and Python/FastAPI  
+Master's student in Information Security  
+Interested in secure web applications, APIs, and system design
 
- Other  
-- Git / GitHub / GitLab  
-- Basic DevOps & Linux  
-- Web & application security fundamentals 
+## Tech Stack
+
+**Frontend**  
+React, TypeScript, JavaScript, Redux, React Query, MUI, HTML, CSS
+
+**Backend**  
+Python, FastAPI, SQLAlchemy, Alembic, REST APIs, JWT Auth  
+Node.js
+
+**AI / LLM**  
+LangChain, OpenAI API
+
+**DevOps & Infrastructure**  
+Docker, Docker Compose, nginx, Certbot (SSL), GitHub Actions (CI/CD)  
+Linux server administration, VPS deployment (OVH)  
+Basic cloud/PaaS deployment (Vercel, Railway)
+
+**Other**  
+Git / GitHub / GitLab  
+Web & application security fundamentals
